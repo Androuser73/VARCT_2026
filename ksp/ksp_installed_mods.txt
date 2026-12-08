@@ -1,0 +1,74 @@
+AtmosphereAutopilot (Fly-By-Wire)
+B9 Part Switch
+ballisticfox's lukewarm TUFX profile
+ballisticfox's neutral TUFX profile
+ballisticfox's vintage TUFX profile
+Better Kerbol
+Better_KSP
+BetterTimeWarpContinued
+Camera Tools continued
+ClickThrough Blocker
+Community Parts Titles
+Community Parts Titles Extras: Categories
+Community Tech Tree
+Community Terrain Texture Pack
+Craft Manager
+Custom Barn Kit
+Distant Object Enhancement /L
+Distant Object Enhancement /L - default config
+Environmental Visual Enhancements Redux
+Firespitter Core
+Hangar Extender
+Harmony 2
+HyperEdit
+Kcalbeloh System
+Kcalbeloh System 4k Textures
+Kerbal Attachment System
+Kerbal Joint Reinforcement Continued
+Kopernicus Expansion Continued-er
+Kopernicus Planetary System Modifier
+KRPC MechJeb
+kRPC: Remote Procedure Call Server
+KSP Community Fixes
+KSP Texture Loader
+KXAPI
+MechJeb 2
+Modular Computer Package Revived
+ModularFlightIntegrator
+Module Manager
+Outer Planets Mod
+Outer Planets Mod - Parallax with Scatter
+Parallax - Stock Planet Textures
+Parallax - Stock Scatter Textures
+Parallax (OLD)
+PlanetShine
+PlanetShine - Default configuration
+Reentry Particle Effect Renewed
+ReStock
+ReStock+
+Rocket Sound Enhancement
+Rocket Sound Enhancement - Default
+SCANsat
+Scatterer
+Shabby
+Shaddy
+Simple Repaint
+Singularity
+SpaceTux Library
+Spectra
+Spectra EVE 64k Kerbin clouds
+Spectra Scatterer
+Spectra Scatterer Jool shine on Laythe
+Stock Waterfall Effects
+TextureReplacer
+Textures Unlimited
+Toolbar Controller
+Trajectories
+TUFX
+TweakScale Rescaled
+TweakScale Rescaled Redistributable
+TweakScale Rescaled SafetyNet
+Vertex Color Map Emissive
+Vertex Mitchell-Netravali Filtered Heightmap
+Waterfall - Restock
+Waterfall Core
