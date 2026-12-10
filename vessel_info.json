@@ -1,0 +1,124 @@
+{
+  "name": "MunLanding",
+  "mass_total": 48062.515625,
+  "dry_mass_total": 12462.5146484375,
+  "part_count": 42,
+  "stages": [
+    {
+      "decouple_stage": 4,
+      "mass": 31040.001953125,
+      "dry_mass": 6440.001953125,
+      "parts": 16,
+      "engines": [
+        "4× BACC \"Thumper\" Solid Fuel Booster"
+      ],
+      "thrust_vac": 1200000.0,
+      "isp_vac": 209.99999999999997
+    },
+    {
+      "decouple_stage": 3,
+      "mass": 8040.0,
+      "dry_mass": 2040.0,
+      "parts": 4,
+      "engines": [
+        "1× LV-T30 \"Reliant\" Liquid Fuel Engine"
+      ],
+      "thrust_vac": 240000.0,
+      "isp_vac": 310.0
+    },
+    {
+      "decouple_stage": 1,
+      "mass": 6502.5123291015625,
+      "dry_mass": 2502.5123291015625,
+      "parts": 4,
+      "engines": [
+        "1× LV-T45 \"Swivel\" Liquid Fuel Engine"
+      ],
+      "thrust_vac": 215000.0,
+      "isp_vac": 320.0
+    },
+    {
+      "decouple_stage": -1,
+      "mass": 2480.0,
+      "dry_mass": 1480.0,
+      "parts": 18,
+      "engines": [
+        "1× LV-909 \"Terrier\" Liquid Fuel Engine"
+      ],
+      "thrust_vac": 60000.0,
+      "isp_vac": 345.0
+    }
+  ],
+  "engines": [
+    {
+      "title": "LV-909 \"Terrier\" Liquid Fuel Engine",
+      "stage": 0,
+      "decouple_stage": -1,
+      "thrust_vac": 60000.0,
+      "isp_vac": 345.0,
+      "isp_asl": 85.0,
+      "mass": 500.0,
+      "dry_mass": 500.0
+    },
+    {
+      "title": "LV-T45 \"Swivel\" Liquid Fuel Engine",
+      "stage": 2,
+      "decouple_stage": 1,
+      "thrust_vac": 215000.0,
+      "isp_vac": 320.0,
+      "isp_asl": 250.0,
+      "mass": 1500.0,
+      "dry_mass": 1500.0
+    },
+    {
+      "title": "LV-T30 \"Reliant\" Liquid Fuel Engine",
+      "stage": 5,
+      "decouple_stage": 3,
+      "thrust_vac": 240000.0,
+      "isp_vac": 310.0,
+      "isp_asl": 265.0,
+      "mass": 1250.0,
+      "dry_mass": 1250.0
+    },
+    {
+      "title": "BACC \"Thumper\" Solid Fuel Booster",
+      "stage": 5,
+      "decouple_stage": 4,
+      "thrust_vac": 300000.0,
+      "isp_vac": 210.0,
+      "isp_asl": 175.0,
+      "mass": 7650.00048828125,
+      "dry_mass": 1500.00048828125
+    },
+    {
+      "title": "BACC \"Thumper\" Solid Fuel Booster",
+      "stage": 5,
+      "decouple_stage": 4,
+      "thrust_vac": 300000.0,
+      "isp_vac": 210.0,
+      "isp_asl": 175.0,
+      "mass": 7650.00048828125,
+      "dry_mass": 1500.00048828125
+    },
+    {
+      "title": "BACC \"Thumper\" Solid Fuel Booster",
+      "stage": 5,
+      "decouple_stage": 4,
+      "thrust_vac": 300000.0,
+      "isp_vac": 210.0,
+      "isp_asl": 175.0,
+      "mass": 7650.00048828125,
+      "dry_mass": 1500.00048828125
+    },
+    {
+      "title": "BACC \"Thumper\" Solid Fuel Booster",
+      "stage": 5,
+      "decouple_stage": 4,
+      "thrust_vac": 300000.0,
+      "isp_vac": 210.0,
+      "isp_asl": 175.0,
+      "mass": 7650.00048828125,
+      "dry_mass": 1500.00048828125
+    }
+  ]
+}

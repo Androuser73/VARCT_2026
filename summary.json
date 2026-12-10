@@ -1,0 +1,112 @@
+{
+  "flight_duration": 26910.21600050544,
+  "max": {
+    "altitude_sea": {
+      "value": 9975411.116853073,
+      "met": 17855.653306449763,
+      "altitude": 9975411.116853073
+    },
+    "speed_surface": {
+      "value": 2892.247158313742,
+      "met": 980.7458992272295,
+      "altitude": 95107.14714382868
+    },
+    "speed_orbital": {
+      "value": 3094.4285779144857,
+      "met": 980.7458992272295,
+      "altitude": 95107.14714382868
+    },
+    "g_force": {
+      "value": 4.714706897735596,
+      "met": 970.7458992288302,
+      "altitude": 93712.2135153208
+    },
+    "dynamic_pressure": {
+      "value": 37262.18359375,
+      "met": 44.91999999280961,
+      "altitude": 8591.155978932977
+    },
+    "apoapsis": {
+      "value": 10764077.561800165,
+      "met": 987.745899226109,
+      "altitude": 96471.26333422668
+    }
+  },
+  "orbit_insertion": {
+    "met": 262.1025683222251,
+    "speed_orbital": 2232.6804402871553,
+    "apoapsis": 116437.98062676657,
+    "periapsis": 81053.6191852853,
+    "mass": 5964.13232421875,
+    "period": 1952.868183576929,
+    "inclination": 0.038014761739238706,
+    "eccentricity": 0.025319909934514166
+  },
+  "tli_burn": {
+    "index": 3,
+    "body": "Kerbin",
+    "start_met": 951.7458992318716,
+    "end_met": 970.7458992288302,
+    "duration": 18.99999999695865,
+    "stage_start": 2,
+    "stage_end": 2,
+    "mass_start": 5939.3720703125,
+    "mass_end": 4637.640625,
+    "propellant_used": 1301.7314453125,
+    "thrust_max": 214999.984375,
+    "isp_effective": 319.99998476028253,
+    "delta_v": 776.3655020512391,
+    "altitude_surface_start": 91666.53031156806,
+    "altitude_surface_end": 91602.25403127703,
+    "speed_surface_start": 2079.0022270154695,
+    "speed_surface_end": 2852.206523534964,
+    "speed_orbital_start": 2280.766094080883,
+    "speed_orbital_end": 3054.1878425708433,
+    "vspeed_start": 37.05054918581118
+  },
+  "approach": {
+    "met": 26433.773838662273,
+    "body": "Mun",
+    "altitude": 74949.15349006312,
+    "speed_surface": 398.49867576214996,
+    "speed_orbital": 409.3220402552486,
+    "vspeed": -147.40824015640155,
+    "mass": 2223.070556640625
+  },
+  "braking_burn": {
+    "index": 6,
+    "body": "Mun",
+    "start_met": 23940.658456595324,
+    "end_met": 23949.658456593883,
+    "duration": 8.99999999855936,
+    "stage_start": 0,
+    "stage_end": 0,
+    "mass_start": 2452.64306640625,
+    "mass_end": 2302.962890625,
+    "propellant_used": 149.68017578125,
+    "thrust_max": 59999.99609375,
+    "isp_effective": 347.64867592811083,
+    "delta_v": 214.68077022650056,
+    "altitude_surface_start": 116676.04393098498,
+    "altitude_surface_end": 116685.23827214015,
+    "speed_surface_start": 651.2432253493371,
+    "speed_surface_end": 438.07977951461044,
+    "speed_orbital_start": 664.5638575465222,
+    "speed_orbital_end": 451.3955831675678,
+    "vspeed_start": 10.267916582825904
+  },
+  "touchdown": {
+    "met": 26899.2160005072,
+    "body": "Mun",
+    "speed_surface": 1.3495190009130897,
+    "vspeed": -1.3495187486160258,
+    "hspeed": 0.0008252025809550461,
+    "alt_surf": 2.5746946247236338,
+    "mass": 1808.02294921875,
+    "situation": "landed"
+  },
+  "landed_on": "Mun",
+  "burn_count": 14,
+  "tli_to_touchdown_time": 25928.47010127837,
+  "launch_to_touchdown_time": 26899.2160005072
+}
