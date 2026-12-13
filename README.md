@@ -51,3 +51,5 @@ python_mat_model/landing.py - моделирование торможения и
 python_mat_model/common.py - общие функции, физические константы, чтение данных, вычисление отклонений
 
 python_mat_model/requirements.txt - список необходимых библиотек python
+
+varct_2026_main_report.docx - основной отчёт проекта
