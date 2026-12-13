@@ -53,3 +53,5 @@ python_mat_model/common.py - общие функции, физические к�
 python_mat_model/requirements.txt - список необходимых библиотек python
 
 varct_2026_main_report.docx - основной отчёт проекта
+
+project_luna9.pptx - презентация для защиты
