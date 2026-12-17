@@ -30,7 +30,7 @@ def replay(q,isp,ground):
         return np.r_[v,-MM*r/np.linalg.norm(r)**3-F/max(m,1)*speed/max(np.linalg.norm(speed),.1),-F/(isp*G0)] #часть мат модели для части ксп в трёхмерном пространстве
     def contact(ti,y):return np.linalg.norm(y[:3])-r0
     contact.terminal=True;contact.direction=-1
-    sol=solve_ivp(rhs,(0,t[-1]),y0,t_eval=t,events=contact,rtol=1e-7,atol=1e-5,max_step=.15)
+    sol=solve_ivp(rhs,(0,t[-1]),y0,t_eval=t,events=contact,rtol=1e-7,atol=1e-5,max_step=.15) #решение системы уравнений до условного достижения грунта
     r,v,m=sol.y[:3].T,sol.y[3:6].T,sol.y[6]; rel=v-np.cross(np.broadcast_to(omega,r.shape),r)
     return sol.t,np.linalg.norm(r,axis=1)-RM,np.linalg.norm(rel,axis=1),m,sol
 
