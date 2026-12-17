@@ -26,7 +26,7 @@ def replay(q,isp,ground):
     # Ось вращения определяется по орбитальному движению Муны (в системе kRPC).
     p=vec(q.iloc[0],'mun'); v=np.array([q.iloc[0]['mun_v'+k] for k in 'xyz']); axis=np.cross(p,v); omega=axis/np.linalg.norm(axis)*(2*np.pi/138984.) #получает положение и скорость муны, потом находит нормаль к орбитальной плоскости и далее умножает его на модуль угловой скорости, тем самым давая угловой скорости направление
     def rhs(ti,y):
-        r,v,m=y[:3],y[3:6],y[6]; speed=v-np.cross(omega,r); F=np.interp(ti,t,u)
+        r,v,m=y[:3],y[3:6],y[6]; speed=v-np.cross(omega,r); F=np.interp(ti,t,u) #speed - расчёт относительной скорости
         return np.r_[v,-MM*r/np.linalg.norm(r)**3-F/max(m,1)*speed/max(np.linalg.norm(speed),.1),-F/(isp*G0)]
     def contact(ti,y):return np.linalg.norm(y[:3])-r0
     contact.terminal=True;contact.direction=-1
