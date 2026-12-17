@@ -43,7 +43,7 @@ def main():
     # Отдельный расчёт финального спуска от первого основного посадочного торможения.
     final_burn=next(x for x in b if x['body']=='Mun' and x['start_met']>descent['met'] and x['duration']>0)
     q=q[q.met>=final_burn['start_met']].copy(); isp=next(x['isp_vac'] for x in info['engines'] if 'Terrier' in x['title'])
-    tk,hk,vk,mk,sol=replay(q,isp,nearest(d,touch["met"]).alt_sea-nearest(d,touch["met"]).alt_surf); n=len(tk); end=q.iloc[n-1]
+    tk,hk,vk,mk,sol=replay(q,isp,nearest(d,touch["met"]).alt_sea-nearest(d,touch["met"]).alt_surf); n=len(tk); end=q.iloc[n-1] #позволяет провести сравнение моделей
     burns=[x for x in b if x['body']=='Mun']; positive=[x for x in burns if x['duration']>0]
     durations=sum(x['duration'] for x in positive)
     mflow=np.divide(mun.thrust.to_numpy(),mun.isp.to_numpy()*G0,out=np.zeros(len(mun)),where=mun.isp.to_numpy()>0)
