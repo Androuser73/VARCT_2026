@@ -7,8 +7,8 @@ def real_braking():
     F,I=H['thrust'],H['isp']; flow=F/(I*G0); h0,v0=H['braking_height'],H['approach_speed']; vcut=5. # допущение «несколько м/с»
     def solve(m0):
         def rhs(t,y):
-            h,v,m=y; return [-v,ML/(RL+h)**2-F/m,-flow]
-        def stop(t,y):return y[1]-vcut
+            h,v,m=y; return [-v,ML/(RL+h)**2-F/m,-flow] #части из системы мат модели
+        def stop(t,y):return y[1]-vcut #следующее всё это метод подбора массы
         stop.terminal=True;stop.direction=-1
         return solve_ivp(rhs,(0,min(100.,(m0-50)/flow)),[h0,v0,m0],events=stop,rtol=1e-10,atol=1e-8,dense_output=True,max_step=.25)
     def err(m):
@@ -24,7 +24,7 @@ def replay(q,isp,ground):
     t=q.met.to_numpy()-q.met.iloc[0]; u=q.thrust.to_numpy(); y0=np.r_[state(q.iloc[0],True),q.mass.iloc[0]]
     r0=RM+ground
     # Ось вращения определяется по орбитальному движению Муны (в системе kRPC).
-    p=vec(q.iloc[0],'mun'); v=np.array([q.iloc[0]['mun_v'+k] for k in 'xyz']); axis=np.cross(p,v); omega=axis/np.linalg.norm(axis)*(2*np.pi/138984.)
+    p=vec(q.iloc[0],'mun'); v=np.array([q.iloc[0]['mun_v'+k] for k in 'xyz']); axis=np.cross(p,v); omega=axis/np.linalg.norm(axis)*(2*np.pi/138984.) #получает положение и скорость муны, потом находит нормаль к орбитальной плоскости и далее умножает его на модуль угловой скорости, тем самым давая угловой скорости направление
     def rhs(ti,y):
         r,v,m=y[:3],y[3:6],y[6]; speed=v-np.cross(omega,r); F=np.interp(ti,t,u)
         return np.r_[v,-MM*r/np.linalg.norm(r)**3-F/max(m,1)*speed/max(np.linalg.norm(speed),.1),-F/(isp*G0)]
